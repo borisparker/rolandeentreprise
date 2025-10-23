@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ROLANDE ENTREPRISE</title>
+    <meta name="description" content="ROLANDE ENTREPRISE, société camerounaise polyvalente basée à Bonabéri. Commerce général, Import-Export, Immobilier, Transport, Restauration et plus de 15 secteurs d'activités au Cameroun." />
+    <meta name="keywords" content="commerce général Cameroun, import-export Bonabéri, immobilier Douala, services Cameroun, ROLANDE ENTREPRISE, transport Cameroun, restauration Douala" />
+    <meta name="author" content="ROLANDE ENTREPRISE" />
+    <link rel="canonical" href="https://rolandeentreprise.com" />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logo rolande sans fond.png" />
+    <link rel="apple-touch-icon" href="images/logo rolande sans fond.png" />
+    <link rel="shortcut icon" href="images/logo rolande sans fond.png" />
+
+    <meta property="og:title" content="ROLANDE ENTREPRISE - Commerce, Immobilier, Transport au Cameroun" />
+    <meta property="og:description" content="Entreprise camerounaise polyvalente offrant des services dans plus de 15 secteurs. Commerce, immobilier, transport, restauration et bien plus à Bonabéri, Cameroun." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@rolande_entreprise" />
+    <meta name="twitter:title" content="ROLANDE ENTREPRISE - Services polyvalents au Cameroun" />
+    <meta name="twitter:description" content="Commerce, immobilier, transport et 15+ secteurs d'activités à Bonabéri, Cameroun" />
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                DEFAULT: 'hsl(214 100% 50%)',
+                foreground: 'hsl(0 0% 100%)',
+              },
+              secondary: {
+                DEFAULT: 'hsl(0 84% 60%)',
+                foreground: 'hsl(0 0% 100%)',
+              },
+              accent: {
+                DEFAULT: 'hsl(38 92% 50%)',
+                foreground: 'hsl(0 0% 100%)',
+              },
+              background: 'hsl(0 0% 100%)',
+              foreground: 'hsl(214 100% 15%)',
+              card: 'hsl(0 0% 100%)',
+              'card-foreground': 'hsl(214 100% 15%)',
+              muted: 'hsl(214 20% 96%)',
+              'muted-foreground': 'hsl(214 15% 45%)',
+              border: 'hsl(214 30% 90%)',
+              input: 'hsl(214 30% 90%)',
+              ring: 'hsl(214 100% 50%)',
+            },
+            borderRadius: {
+              lg: '0.75rem',
+              md: 'calc(0.75rem - 2px)',
+              sm: 'calc(0.75rem - 4px)',
+            },
+            keyframes: {
+              'fade-in': {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              'fade-in-up': {
+                '0%': { opacity: '0', transform: 'translateY(40px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              'slide-in-left': {
+                '0%': { opacity: '0', transform: 'translateX(-40px)' },
+                '100%': { opacity: '1', transform: 'translateX(0)' },
+              },
+              'slide-in-right': {
+                '0%': { opacity: '0', transform: 'translateX(40px)' },
+                '100%': { opacity: '1', transform: 'translateX(0)' },
+              },
+              'scale-in': {
+                '0%': { opacity: '0', transform: 'scale(0.95)' },
+                '100%': { opacity: '1', transform: 'scale(1)' },
+              },
+              'float': {
+                '0%, 100%': { transform: 'translateY(0px)' },
+                '50%': { transform: 'translateY(-10px)' },
+              },
+            },
+            animation: {
+              'fade-in': 'fade-in 0.6s ease-out',
+              'fade-in-up': 'fade-in-up 0.8s ease-out',
+              'slide-in-left': 'slide-in-left 0.6s ease-out',
+              'slide-in-right': 'slide-in-right 0.6s ease-out',
+              'scale-in': 'scale-in 0.4s ease-out',
+              'float': 'float 3s ease-in-out infinite',
+            },
+          },
+        },
+      }
+    </script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  </head>
+
+  <body class="bg-background text-foreground font-sans antialiased">
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border shadow-sm">
+      <div class="container mx-auto px-4">
+        <div class="flex items-center justify-between h-20">
+          <!-- Logo -->
+          <button onclick="navigateTo('home')" class="flex items-center space-x-3 group">
+            <img 
+              src="images/logo rolande sans fond.png" 
+              alt="ROLANDE ENTREPRISE Logo" 
+              class="h-12 w-12 object-contain group-hover:scale-105 transition-transform"
+            />
+            <div class="text-2xl font-bold text-gradient group-hover:scale-105 transition-transform">
+              ROLANDE ENTREPRISE
+            </div>
+          </button>
+
+          <!-- Desktop Navigation -->
+          <nav class="hidden md:flex items-center space-x-1">
+            <button onclick="navigateTo('home')" class="nav-link" data-page="home">
+              <span class="nav-button">Accueil</span>
+            </button>
+            <button onclick="navigateTo('about')" class="nav-link" data-page="about">
+              <span class="nav-button">À propos</span>
+            </button>
+            <button onclick="navigateTo('services')" class="nav-link" data-page="services">
+              <span class="nav-button">Services</span>
+            </button>
+            <button onclick="navigateTo('gallery')" class="nav-link" data-page="gallery">
+              <span class="nav-button">Galerie</span>
+            </button>
+            <button onclick="navigateTo('contact')" class="nav-link" data-page="contact">
+              <span class="nav-button">Contact</span>
+            </button>
+          </nav>
+
+          <!-- CTA Button Desktop -->
+          <div class="hidden md:block">
+            <button onclick="navigateTo('contact')" class="bg-gradient-to-r from-primary to-accent text-white px-6 py-3 rounded-lg font-semibold hover:shadow-lg transition-all hover:scale-105">
+              Contactez-nous
+            </button>
+          </div>
+
+          <!-- Mobile Menu Button -->
+          <button
+            id="mobile-menu-button"
+            class="md:hidden p-2 hover:bg-muted rounded-lg transition-colors"
+            onclick="toggleMobileMenu()"
+          >
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden py-4 hidden">
+          <nav class="flex flex-col space-y-2">
+            <button onclick="navigateTo('home'); closeMobileMenu();" class="nav-link" data-page="home">
+              <span class="nav-button w-full justify-start">Accueil</span>
+            </button>
+            <button onclick="navigateTo('about'); closeMobileMenu();" class="nav-link" data-page="about">
+              <span class="nav-button w-full justify-start">À propos</span>
+            </button>
+            <button onclick="navigateTo('services'); closeMobileMenu();" class="nav-link" data-page="services">
+              <span class="nav-button w-full justify-start">Services</span>
+            </button>
+            <button onclick="navigateTo('gallery'); closeMobileMenu();" class="nav-link" data-page="gallery">
+              <span class="nav-button w-full justify-start">Galerie</span>
+            </button>
+            <button onclick="navigateTo('contact'); closeMobileMenu();" class="nav-link" data-page="contact">
+              <span class="nav-button w-full justify-start">Contact</span>
+            </button>
+            <button onclick="navigateTo('contact'); closeMobileMenu();" class="mt-4 bg-gradient-to-r from-primary to-accent text-white w-full py-3 rounded-lg font-semibold">
+              Contactez-nous
+            </button>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+      <!-- Home Page -->
+      <div id="home-page" class="page active">
+        <!-- Hero Section -->
+        <section class="relative min-h-screen flex items-center justify-center overflow-hidden" style="background-image: linear-gradient(135deg, rgba(0, 102, 255, 0.85), rgba(245, 158, 11, 0.75)), url('assets/hero-bg.jpg'); background-size: cover; background-position: center; background-attachment: fixed;">
+          <div class="absolute inset-0 bg-gradient-to-b from-transparent to-background/30"></div>
+          
+          <div class="container mx-auto px-4 text-center relative z-10 pt-20">
+            <div class="max-w-4xl mx-auto space-y-8 animate-fade-in-up">
+              <h1 class="text-5xl md:text-7xl font-bold text-white leading-tight">
+                ROLANDE ENTREPRISE
+              </h1>
+              <p class="text-xl md:text-2xl text-white/95 font-medium">
+                L'excellence au service de tous les secteurs
+              </p>
+              <p class="text-lg md:text-xl text-white/90 max-w-2xl mx-auto">
+                Votre partenaire de confiance au Cameroun pour le commerce, l'immobilier, 
+                le transport, la restauration et bien plus encore.
+              </p>
+              <div class="flex flex-col sm:flex-row gap-4 justify-center pt-6">
+                <button onclick="navigateTo('services')" class="w-full sm:w-auto bg-white text-primary hover:bg-white/90 px-8 py-4 rounded-lg font-semibold transition-all hover:scale-105 shadow-lg">
+                  Découvrir nos services
+                  <i data-lucide="arrow-right" class="ml-2 w-5 h-5 inline"></i>
+                </button>
+                <button onclick="navigateTo('contact')" class="w-full sm:w-auto bg-white/10 text-white border-2 border-white hover:bg-white hover:text-primary backdrop-blur-sm px-8 py-4 rounded-lg font-semibold transition-all">
+                  Nous contacter
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Scroll Indicator -->
+          <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-float">
+            <div class="w-6 h-10 border-2 border-white rounded-full flex items-start justify-center p-2">
+              <div class="w-1.5 h-3 bg-white rounded-full animate-pulse"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Services Overview -->
+        <section class="section-padding bg-muted/30">
+          <div class="container mx-auto">
+            <div class="text-center mb-12 space-y-4 animate-fade-in">
+              <h2 class="text-4xl md:text-5xl font-bold">
+                Nos Domaines d'Expertise
+              </h2>
+              <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
+                Une entreprise polyvalente au service de votre réussite
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div class="card-hover animate-fade-in-up border-none shadow-lg bg-card rounded-xl p-6 space-y-4" style="animation-delay: 0ms;">
+                <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-primary/10 to-accent/10 flex items-center justify-center text-primary">
+                  <i data-lucide="shopping-cart" class="w-7 h-7"></i>
+                </div>
+                <h3 class="text-xl font-semibold">Commerce Général</h3>
+                <p class="text-muted-foreground">Import-Export, Brocante, Friperie</p>
+              </div>
+
+              <div class="card-hover animate-fade-in-up border-none shadow-lg bg-card rounded-xl p-6 space-y-4" style="animation-delay: 100ms;">
+                <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-primary/10 to-accent/10 flex items-center justify-center text-secondary">
+                  <i data-lucide="building-2" class="w-7 h-7"></i>
+                </div>
+                <h3 class="text-xl font-semibold">Immobilier</h3>
+                <p class="text-muted-foreground">Vente et location de propriétés</p>
+              </div>
+
+              <div class="card-hover animate-fade-in-up border-none shadow-lg bg-card rounded-xl p-6 space-y-4" style="animation-delay: 200ms;">
+                <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-primary/10 to-accent/10 flex items-center justify-center text-accent">
+                  <i data-lucide="truck" class="w-7 h-7"></i>
+                </div>
+                <h3 class="text-xl font-semibold">Transport</h3>
+                <p class="text-muted-foreground">Location de véhicules et transport</p>
+              </div>
+
+              <div class="card-hover animate-fade-in-up border-none shadow-lg bg-card rounded-xl p-6 space-y-4" style="animation-delay: 300ms;">
+                <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-primary/10 to-accent/10 flex items-center justify-center text-primary">
+                  <i data-lucide="home" class="w-7 h-7"></i>
+                </div>
+                <h3 class="text-xl font-semibold">Meubles & Électroménager</h3>
+                <p class="text-muted-foreground">Vente et location d'équipements</p>
+              </div>
+
+              <div class="card-hover animate-fade-in-up border-none shadow-lg bg-card rounded-xl p-6 space-y-4" style="animation-delay: 400ms;">
+                <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-primary/10 to-accent/10 flex items-center justify-center text-secondary">
+                  <i data-lucide="utensils" class="w-7 h-7"></i>
+                </div>
+                <h3 class="text-xl font-semibold">Restauration</h3>
+                <p class="text-muted-foreground">Traiteur, Snack-bar, Restaurant</p>
+              </div>
+
+              <div class="card-hover animate-fade-in-up border-none shadow-lg bg-card rounded-xl p-6 space-y-4" style="animation-delay: 500ms;">
+                <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-primary/10 to-accent/10 flex items-center justify-center text-accent">
+                  <i data-lucide="briefcase" class="w-7 h-7"></i>
+                </div>
+                <h3 class="text-xl font-semibold">Services Professionnels</h3>
+                <p class="text-muted-foreground">Comptabilité, Finance, Immigration</p>
+              </div>
+            </div>
+
+            <div class="text-center mt-12">
+              <button onclick="navigateTo('services')" class="bg-gradient-to-r from-primary to-accent text-white px-8 py-4 rounded-lg font-semibold hover:shadow-lg transition-all hover:scale-105">
+                Voir tous nos services
+                <i data-lucide="arrow-right" class="ml-2 w-5 h-5 inline"></i>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="section-padding">
+          <div class="container mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+              <div class="space-y-6 animate-slide-in-left">
+                <h2 class="text-4xl md:text-5xl font-bold">
+                  Pourquoi Choisir ROLANDE ENTREPRISE ?
+                </h2>
+                <div class="space-y-4">
+                  <div class="flex items-start space-x-4">
+                    <div class="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                    <div>
+                      <h3 class="font-semibold text-lg mb-1">Expertise Polyvalente</h3>
+                      <p class="text-muted-foreground">
+                        Plus de 15 secteurs d'activités pour répondre à tous vos besoins
+                      </p>
+                    </div>
+                  </div>
+                  <div class="flex items-start space-x-4">
+                    <div class="w-2 h-2 rounded-full bg-secondary mt-2 flex-shrink-0"></div>
+                    <div>
+                      <h3 class="font-semibold text-lg mb-1">Service de Qualité</h3>
+                      <p class="text-muted-foreground">
+                        Un engagement constant envers l'excellence et la satisfaction client
+                      </p>
+                    </div>
+                  </div>
+                  <div class="flex items-start space-x-4">
+                    <div class="w-2 h-2 rounded-full bg-accent mt-2 flex-shrink-0"></div>
+                    <div>
+                      <h3 class="font-semibold text-lg mb-1">Présence Locale</h3>
+                      <p class="text-muted-foreground">
+                        Basés à Bonabéri, nous connaissons le marché camerounais
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <button onclick="navigateTo('about')" class="bg-primary text-white px-6 py-3 rounded-lg font-semibold hover:shadow-lg transition-all hover:scale-105">
+                  En savoir plus
+                  <i data-lucide="arrow-right" class="ml-2 w-5 h-5 inline"></i>
+                </button>
+              </div>
+
+              <div class="relative animate-slide-in-right">
+                <div class="aspect-square rounded-2xl bg-gradient-to-br from-primary/20 via-accent/20 to-secondary/20 p-8">
+                  <div class="w-full h-full rounded-xl bg-card shadow-2xl flex items-center justify-center">
+                    <div class="text-center space-y-4 p-8">
+                      <div class="text-6xl font-bold text-gradient">15+</div>
+                      <p class="text-xl font-semibold">Secteurs d'Activités</p>
+                      <p class="text-muted-foreground">
+                        Une solution unique pour tous vos besoins professionnels
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section-padding bg-gradient-to-r from-primary via-accent to-secondary text-white">
+          <div class="container mx-auto text-center space-y-8">
+            <h2 class="text-4xl md:text-5xl font-bold animate-fade-in">
+              Prêt à Démarrer Votre Projet ?
+            </h2>
+            <p class="text-xl md:text-2xl max-w-2xl mx-auto opacity-95 animate-fade-in-up">
+              Contactez-nous dès aujourd'hui et découvrez comment nous pouvons vous aider
+            </p>
+            <button onclick="navigateTo('contact')" class="animate-scale-in bg-white text-primary hover:bg-white/90 hover:scale-105 shadow-2xl text-lg px-12 py-6 rounded-lg font-semibold transition-all">
+              Contactez-nous maintenant
+              <i data-lucide="arrow-right" class="ml-2 w-6 h-6 inline"></i>
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <!-- Other pages will be loaded here -->
+      <div id="about-page" class="page hidden"></div>
+      <div id="services-page" class="page hidden"></div>
+      <div id="gallery-page" class="page hidden"></div>
+      <div id="contact-page" class="page hidden"></div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer" class="bg-foreground text-background">
+      <div class="container mx-auto px-4 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <!-- Company Info -->
+          <div class="space-y-4">
+            <div class="flex items-center space-x-3">
+              <img 
+                src="images/logo rolande sans fond.png" 
+                alt="ROLANDE ENTREPRISE Logo" 
+                class="h-10 w-10 object-contain"
+              />
+              <h3 class="text-xl font-bold text-accent">ROLANDE ENTREPRISE</h3>
+            </div>
+            <p class="text-sm opacity-90">
+              L'excellence au service de tous les secteurs.
+            </p>
+            <div class="flex space-x-4">
+              <a href="#" class="hover:text-accent transition-colors" aria-label="Facebook">
+                <i data-lucide="facebook" class="w-5 h-5"></i>
+              </a>
+              <a href="#" class="hover:text-accent transition-colors" aria-label="Instagram">
+                <i data-lucide="instagram" class="w-5 h-5"></i>
+              </a>
+              <a href="#" class="hover:text-accent transition-colors" aria-label="LinkedIn">
+                <i data-lucide="linkedin" class="w-5 h-5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="space-y-4">
+            <h4 class="font-semibold text-primary">Liens rapides</h4>
+            <ul class="space-y-2 text-sm">
+              <li><button onclick="navigateTo('home')" class="hover:text-accent transition-colors text-left">Accueil</button></li>
+              <li><button onclick="navigateTo('about')" class="hover:text-accent transition-colors text-left">À propos</button></li>
+              <li><button onclick="navigateTo('services')" class="hover:text-accent transition-colors text-left">Services</button></li>
+              <li><button onclick="navigateTo('gallery')" class="hover:text-accent transition-colors text-left">Galerie</button></li>
+            </ul>
+          </div>
+
+          <!-- Services -->
+          <div class="space-y-4">
+            <h4 class="font-semibold text-primary">Nos Services</h4>
+            <ul class="space-y-2 text-sm opacity-90">
+              <li>Commerce général</li>
+              <li>Import-Export</li>
+              <li>Immobilier</li>
+              <li>Transport</li>
+              <li>Restauration</li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div class="space-y-4">
+            <h4 class="font-semibold text-primary">Contact</h4>
+            <ul class="space-y-3 text-sm">
+              <li class="flex items-start space-x-2">
+                <i data-lucide="map-pin" class="w-4 h-4 mt-0.5 text-accent flex-shrink-0"></i>
+                <span class="opacity-90">
+                  Bonabéri, Entrée Ndobo<br />Cameroun
+                </span>
+              </li>
+              <li class="flex items-center space-x-2">
+                <i data-lucide="phone" class="w-4 h-4 text-accent flex-shrink-0"></i>
+                <a href="tel:+237691710384" class="hover:text-accent transition-colors opacity-90">
+                  +237 691 710 384
+                </a>
+              </li>
+              <li class="flex items-center space-x-2">
+                <i data-lucide="mail" class="w-4 h-4 text-accent flex-shrink-0"></i>
+                <a href="mailto:Brigitteentrepri280@gmail.com" class="hover:text-accent transition-colors opacity-90">
+                  Brigitteentrepri280@gmail.com
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border-t border-background/20 mt-8 pt-8 text-center text-sm opacity-80">
+          <p>&copy; <span id="current-year"></span> ROLANDE ENTREPRISE. Tous droits réservés.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button 
+      id="scroll-to-top" 
+      class="fixed bottom-8 right-8 z-50 bg-gradient-to-r from-primary to-accent text-white p-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 opacity-0 invisible hover:scale-110"
+      onclick="scrollToTop()"
+      aria-label="Remonter en haut"
+    >
+      <i data-lucide="arrow-up" class="w-6 h-6"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
